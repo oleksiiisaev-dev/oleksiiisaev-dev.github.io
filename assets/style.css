@@ -109,4 +109,12 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--g1)}
 @media (max-width:820px){.hero{grid-template-columns:1fr;padding-top:40px;gap:8px}.phones{height:420px}.phone{width:180px;border-radius:30px;padding:7px}.phone img{border-radius:24px}
 .phone.a{transform:rotate(-7deg) translateX(-55px)}.phone.b{transform:rotate(7deg) translateX(60px) translateY(24px)}.stats{grid-template-columns:1fr}.cta-band{padding:32px 22px}}
 @media (max-width:560px){header .wrap{gap:0 8px}header nav{flex-wrap:nowrap;gap:0;margin-left:-8px}header nav a{padding:6px 8px;font-size:14px}.lbl{display:none}.brand{font-size:17px}.brand .logo{width:24px;height:24px}}
+.card.game{--g1:#8b5cf6;--g2:#22d3ee}
+.landscape{position:relative;display:flex;justify-content:center;align-items:center}
+.device{width:100%;max-width:560px;aspect-ratio:19.5/9;border-radius:34px;padding:9px;background:linear-gradient(145deg,#2a2f2c,#0c0f0d);box-shadow:0 40px 80px -30px rgba(0,0,0,.55),inset 0 0 0 2px rgba(255,255,255,.08);animation:float 7s ease-in-out infinite}
+.device img{width:100%;height:100%;object-fit:cover;border-radius:26px;display:block}
+.shots .device{flex:0 0 auto;width:440px;animation:none;scroll-snap-align:start;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.shots .device:hover{transform:translateY(-8px)}
+@media (max-width:820px){.device{border-radius:24px;padding:6px}.device img{border-radius:19px}.shots .device{width:300px}}
+@media (max-width:560px){header nav{overflow-x:auto;max-width:100%;scrollbar-width:none}header nav a{white-space:nowrap}header nav::-webkit-scrollbar{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none}}
